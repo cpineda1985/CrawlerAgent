@@ -1,0 +1,5 @@
+2025-10-07T17:30:18.788Z [Core] INFO: Fetching: https://example.org/
+2025-10-07T17:30:18.786Z [CLI] INFO: Starting crawler with target: https://example.org/
+2025-10-07T17:30:19.350Z [Core] INFO: Title: Example Domain
+2025-10-07T17:30:19.350Z [Scheduler] INFO: All tasks completed.
+2025-10-07T17:30:19.350Z [CLI] INFO: Crawler finished.

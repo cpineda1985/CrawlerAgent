@@ -1,0 +1,39 @@
+{
+  "name": "crawleragent",
+  "version": "1.0.0",
+  "description": "Node.js web crawler (Puppeteer + scheduler + plugins)",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "run": "node app.js --tasks tasks.json",
+    "dev": "node app.js --tasks tasks.json --concurrency 2 --perHostDelayMs 600 --seed 42",
+    "start": "node app.js",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "crawler",
+    "node",
+    "puppeteer",
+    "scraping",
+    "scheduler",
+    "plugins"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "puppeteer": "^24.23.0",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "nodemon": "^3.1.0",
+    "prettier": "^3.2.0"
+  }
+}

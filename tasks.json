@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://example.org/",
+    "parser_id": "generic_static",
+    "args": {
+      "listSelector": "a",
+      "fields": {
+        "title": {
+          "selector": null,
+          "attr": "text"
+        },
+        "url": {
+          "selector": null,
+          "attr": "href"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://quotes.toscrape.com/js/",
+    "parser_id": "generic_dynamic",
+    "args": {
+      "steps": [
+        {
+          "action": "waitForSelector",
+          "selector": ".quote"
+        },
+        {
+          "action": "click",
+          "selector": "li.next > a"
+        },
+        {
+          "action": "waitForSelector",
+          "selector": ".quote"
+        }
+      ],
+      "listSelector": ".quote",
+      "fields": {
+        "text": {
+          "selector": ".text",
+          "attr": "text"
+        },
+        "author": {
+          "selector": ".author",
+          "attr": "text"
+        }
+      }
+    }
+  }
+]
