@@ -13,7 +13,7 @@ npm i -D nodemon eslint prettier eslint-config-prettier eslint-plugin-import
 ```
 
 I used **VS Code** for real-time debugging with a `.vscode` folder, and added a `.gitignore` file since the assessment was uploaded to GitHub:
-➡️ [https://github.com/cdpineda/CrawlerAgent](https://github.com/cdpineda/CrawlerAgent)
+➡️ [https://github.com/cpineda1985/CrawlerAgent](https://github.com/cpineda1985/CrawlerAgent)
 
 ---
 

@@ -26,7 +26,7 @@ It supports both **static** and **dynamic (AJAX)** pages through a plugin system
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/cdpineda/CrawlerAgent
+git clone https://github.com/cpineda1985/CrawlerAgent
 cd CrawlerAgent
 npm install
 ```
