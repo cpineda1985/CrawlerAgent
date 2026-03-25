@@ -1,26 +1,30 @@
-# CrawlerAgent (Node.js + Puppeteer)
+# Web Crawler & Data Extractor
 
-A lightweight modular web crawler built in **Node.js (CommonJS)** using **Puppeteer**.
-It supports both **static** and **dynamic (AJAX)** pages through a plugin system and an in-memory scheduler.
+> A modular web crawler that extracts structured data from static and dynamic (JavaScript-rendered) pages. Built with Node.js and Puppeteer.
 
----
+## What it solves
 
-## 🧩 Features
+You need data from websites that don't offer an API. Some pages load content dynamically with JavaScript, require waiting for AJAX calls, or have complex navigation patterns.
 
-* Generic static and dynamic plugins (config-driven)
-* Per-task JSON output (`outputs/<parserId>_<taskId>.json`)
-* Deterministic runs via SEED
-* Retries and timeouts per phase (navigation, extraction)
-* Lightweight scheduler with concurrency and throttling
-* Fully local execution, no external APIs required
+This tool handles the complexity: it crawls pages, waits for content to load, extracts structured data, and saves it as JSON — all configurable without writing code.
 
----
+## Key features
 
-## 🛠 Requirements
+- **Static & dynamic pages** – Handles plain HTML and JavaScript-rendered content
+- **Configurable extraction** – Define what to extract via JSON tasks, no coding required
+- **Scheduler with throttling** – Controls concurrency and respects rate limits per domain
+- **Retries & timeouts** – Automatic retries with exponential backoff for reliability
+- **Deterministic runs** – Configurable SEED for reproducible results
+- **Per-task JSON output** – Each task saves results to a separate file
+- **Fully local** – No external APIs, runs entirely on your machine
 
-* Node.js **v18 or higher** (tested with v20)
-* Recommended IDE: **Visual Studio Code** (simplified debugging, dependency management)
+## Quick start
 
+```bash
+git clone https://github.com/cpineda1985/CrawlerAgent
+cd CrawlerAgent
+npm install
+```
 ---
 
 ## ⚙️ Setup
@@ -29,6 +33,19 @@ It supports both **static** and **dynamic (AJAX)** pages through a plugin system
 git clone https://github.com/cpineda1985/CrawlerAgent
 cd CrawlerAgent
 npm install
+```
+---
+## Define tasks
+Edit ```tasks.json``` to specify URLs, plugins, and extraction rules:
+
+```json
+[
+  {
+    "url": "https://quotes.toscrape.com/js/",
+    "parserId": "generic_dynamic",
+    "taskId": "quotes_demo"
+  }
+]
 ```
 
 ### Optional `.env`
@@ -98,4 +115,4 @@ tasks.json               # Task definitions
 
 ## 🧾 License
 
-MIT License — created for a technical assessment demonstration.
+MIT License.
